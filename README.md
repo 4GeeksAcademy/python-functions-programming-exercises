@@ -33,9 +33,9 @@ This LearnPack is part of a series. We recommend completing them in order:
 | 1 | [Python for Beginners](https://github.com/4GeeksAcademy/python-beginner-programming-exercises/blob/master/README.md) | print, variables, input and basic operations |
 | 2 | **Python Functions** (📍 you are here) | defining and calling functions, parameters and return |
 | 3 | [Python Lists and Loops](https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises/blob/master/README.md) | lists, for/while loops and iteration patterns |
-| 4 | [Master Python: Functions and Numbers](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.md) | functions, arithmetic operators, the math module, conditionals and simple loops |
-| 5 | [Master Python: Strings and Collections](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.md) | strings, lists, tuples, dictionaries, sets, comprehensions and sorting |
-| 6 | [Master Python: Classes and OOP](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.md) | classes, special methods, inheritance, properties, composition, dataclasses and iterators |
+| 4 | [Master Python: Functions and Refactoring](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.md) | writing functions, scope, refactoring and modules |
+| 5 | [Master Python: Collections and Nested Data](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.md) | lists, grids, tuples, sets, dictionaries, comprehensions and nested data |
+| 6 | [Master Python: Classes and Data Modeling](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.md) | classes, composition, inheritance, dataclasses and type hints |
 
 ⬅️ **Previous:** [Python for Beginners](https://github.com/4GeeksAcademy/python-beginner-programming-exercises)
 
@@ -89,11 +89,11 @@ Each exercise is a small Python application containing the following files:
 
 Thanks to these wonderful people ([emoji key](https://github.com/kentcdodds/all-contributors#emoji-key)):
 
-1. [Alejandro Sanchez (alesanchezr)](https://github.com/alesanchezr), contribution: (coder) 💻,  (idea) 🤔, (build-tests) ⚠️, (pull-request-review) 👀, (build-tutorial) ✅ (documentation) 📖
+1. [Alejandro Sanchez (alesanchezr)](https://github.com/alesanchezr), contribution: (coder) 💻,  (idea) 🤔, (build-tests) ⚠️, (pull-request-review) 👀, (build-tutorial) ✅, (documentation) 📖
 
 2. [Paolo (plucodev)](https://github.com/plucodev), contribution: (bug reports) 🐛, (coder) 💻, (translation) 🌎
 
-3. [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo), contribution: (bug reports) :🐛, (translation) 🌎
+3. [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo), contribution: (bug reports) 🐛, (translation) 🌎
 
 
 This project follows the [all-contributors](https://github.com/kentcdodds/all-contributors) specification.

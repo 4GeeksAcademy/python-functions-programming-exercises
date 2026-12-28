@@ -1,5 +1,6 @@
 <!-- hide -->
-# 🐍 Tutorial y Ejercicios sobre Funciones de Python</h1>
+# 🐍 Tutorial y Ejercicios sobre Funciones de Python
+
 Creado por <a href="https://twitter.com/alesanchezr">@alesanchezr</a> y <a href="https://github.com/4GeeksAcademy/python-functions-programming-exercises/graphs/contributors">otros contribuyentes</a> en <a href="http://4geeksacademy.com/">4Geeks Academy</a>
 
 <a href="https://4geeks.com/interactive-exercise/python-function-exercises"><img height="280" align="right" src="https://raw.githubusercontent.com/4GeeksAcademy/python-lists-loops-programming-exercises/master/python-lp-badge.png"></a>
@@ -30,9 +31,9 @@ Este LearnPack forma parte de una serie. Te recomendamos completarlos en orden:
 | 1 | [Python para principiantes](https://github.com/4GeeksAcademy/python-beginner-programming-exercises/blob/master/README.es.md) | print, variables, input y operaciones básicas |
 | 2 | **Funciones en Python** (📍 estás aquí) | definir y llamar funciones, parámetros y return |
 | 3 | [Listas y bucles en Python](https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises/blob/master/README.es.md) | listas, bucles for/while y patrones de iteración |
-| 4 | [Master Python: Funciones y números](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md) | funciones, operadores aritméticos, el módulo math, condicionales y bucles simples |
-| 5 | [Master Python: Strings y colecciones](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.es.md) | strings, listas, tuplas, diccionarios, sets, comprehensions y ordenamiento |
-| 6 | [Master Python: Clases y POO](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.es.md) | clases, métodos especiales, herencia, propiedades, composición, dataclasses e iteradores |
+| 4 | [Master Python: Funciones y refactorización](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md) | escribir funciones, ámbito, refactorización y módulos |
+| 5 | [Master Python: Colecciones y datos anidados](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.es.md) | listas, cuadrículas, tuplas, sets, diccionarios, comprehensions y datos anidados |
+| 6 | [Master Python: Clases y modelado de datos](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.es.md) | clases, composición, herencia, dataclasses y type hints |
 
 ⬅️ **Anterior:** [Python para principiantes](https://github.com/4GeeksAcademy/python-beginner-programming-exercises)
 
@@ -77,7 +78,7 @@ $ learnpack start
 Cada ejercicio es un pequeño proyecto en Python que contiene los siguientes archivos:
 
 1. **app.py:** representa el archivo de entrada de Python que será ejecutado en el computador.
-2. **README.md:** contiene las instrucciones del ejercicio.
+2. **README.es.md:** contiene las instrucciones del ejercicio.
 3. **test.py:** no tienes que abrir este archivo, contiene los scripts de pruebas del ejercicio.
 
 > Nota: Estos ejercicios tienen calificación automática. Los tests son muy rígidos y estrictos, mi recomendación es que no prestes demasiada atención a los tests y los uses solo como una sugerencia o podrías frustrarte.
@@ -90,11 +91,7 @@ Gracias a estas personas maravillosas ([emoji key](https://github.com/kentcdodds
 
 2. [Paolo (plucodev)](https://github.com/plucodev), contribución: (bug reports) 🐛, (programador) 💻, (traducción) 🌎
 
-3. [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo), contribution: (bug reports) 🐛, (traducción) 🌎
-
-Este proyecto sigue la especificación [all-contributors](https://github.com/kentcdodds/all-contributors).
-
-¡Todas las contribuciones son bienvenidas!
+3. [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo), contribución: (bug reports) 🐛, (traducción) 🌎
 
 Este proyecto sigue la especificación [all-contributors](https://github.com/kentcdodds/all-contributors). ¡Todas las contribuciones son bienvenidas!
 
