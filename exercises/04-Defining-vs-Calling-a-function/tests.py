@@ -14,7 +14,7 @@ def test_for_callable(capsys, app):
 
 @pytest.mark.it('The function multi must return a value')
 def test_for_return_something(capsys, app):
-    assert app.multi(1, 1) == True
+    assert app.multi(1, 1) is not None
 
 @pytest.mark.it('The function multi must receive two numbers and return their multiplication')
 def test_for_integer(capsys, app):

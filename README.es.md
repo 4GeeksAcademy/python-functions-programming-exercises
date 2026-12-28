@@ -8,15 +8,15 @@ Creado por <a href="https://twitter.com/alesanchezr">@alesanchezr</a> y <a href=
 
 Aprende y practica las funciones de Python. Vas a ver los siguientes conceptos:
 
-1. Declarar una función. 
+1. Declarar una función.
 
-2. Llamar a una función. 
+2. Llamar a una función.
 
-3. Alcance de una función. 
+3. Parámetros y `return`.
 
-4. Funciones anidadas.
+4. Funciones lambda.
 
-5. Recursividad de funciones y muchos otros conceptos funcionales. 
+5. Combinar varias funciones.
 
 Todo el tutorial es 👆 interactivo, ✅ calificado automáticamente y con 📹 video tutoriales.
 
@@ -81,7 +81,7 @@ Cada ejercicio es un pequeño proyecto en Python que contiene los siguientes arc
 2. **README.es.md:** contiene las instrucciones del ejercicio.
 3. **test.py:** no tienes que abrir este archivo, contiene los scripts de pruebas del ejercicio.
 
-> Nota: Estos ejercicios tienen calificación automática. Los tests son muy rígidos y estrictos, mi recomendación es que no prestes demasiada atención a los tests y los uses solo como una sugerencia o podrías frustrarte.
+> Nota: Estos ejercicios tienen calificación automática. Los tests son bastante estrictos: úsalos como guía, no como evaluación definitiva.
 
 ## Colaboradores
  

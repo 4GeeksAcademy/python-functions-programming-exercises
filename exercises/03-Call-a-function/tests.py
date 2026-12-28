@@ -16,7 +16,7 @@ def test_for_callable(capsys, app):
 def test_for_integer(capsys, app):
     assert isinstance(app.calculate_area(3,4), int)
 
-@pytest.mark.it('We tried the function sum with length=3 and width=4 and it did not return 12')
+@pytest.mark.it('calculate_area(3, 4) should return 12')
 def test_for_return(capsys, app):
     assert app.calculate_area(3,4) == 12
     assert app.calculate_area(5,4) == 20
@@ -48,5 +48,5 @@ def test_call_calculate_area():
     path = os.path.dirname(os.path.abspath(__file__))+'/app.py'
     with open(path, 'r') as content_file:
         content = content_file.read()
-        regex = re.compile(r"=(\s*)calculate_area\s*\(")
-        assert bool(regex.search(content)) == True
+        calls = re.findall(r"(?<!def )\bcalculate_area\s*\(", content)
+        assert len(calls) >= 3

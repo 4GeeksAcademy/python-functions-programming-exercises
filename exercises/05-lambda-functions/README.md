@@ -32,9 +32,9 @@ multiply = lambda p1,p2: p1 * p2
 
 1. Create a variable called `is_odd`.
 
-2. Assign a **lambda function** to it that returns `True` or `False` if a given number is odd.
+2. Assign a **lambda function** to it that returns `True` if a given number is odd, or `False` otherwise.
 
-## 💡 Hint
+## 💡 Hint:
 
 + Here is how you would declare it like a normal function:
 

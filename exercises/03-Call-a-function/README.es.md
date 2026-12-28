@@ -7,14 +7,14 @@ Una función podría recibir 0 parámetros y devolverá algo siempre, incluso si
 
 👉 [Clic aquí para saber más sobre funciones](https://4geeks.com/es/lesson/working-with-functions-python-es).
 
-Por ejemplo, una función que calcula el área de un cuadrado sería algo como esto:
+Por ejemplo, una función que calcula el área de un cuadrado o un rectángulo sería algo como esto:
 
 ```python
 def calculate_area(length, width):
     return length * width
 ```
 
-Si deseas usar esa función para calcular el área de un cuadrado con:
+Si deseas usar esa función para calcular el área de un rectángulo con:
 
 ```python
 length = 3
@@ -41,6 +41,6 @@ square_area1 = calculate_area(4,4)
 
 ## 💡 Pistas:
 
-- Llama 3 veces a la función `calculate_area`, una por cada cuadrado, pasando la longitud y el ancho de cada cuadrado.
++ Llama 3 veces a la función `calculate_area`, una por cada cuadrado, pasando la longitud y el ancho de cada cuadrado.
 
 + 📹 [Video de 9 min sobre funciones en Python](https://www.youtube.com/watch?v=NE97ylAnrz4).

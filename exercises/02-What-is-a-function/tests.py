@@ -9,7 +9,7 @@ def test_for_callable(capsys, app):
 def test_for_integer(capsys, app):
     assert isinstance(app.sum(3,4), int)
 
-@pytest.mark.it('We tried the function sum with a=3 and b=4 and it did not return 7')
+@pytest.mark.it('sum(3, 4) should return 7')
 def test_for_return(capsys, app):
     assert app.sum(3,4) == 7
 
