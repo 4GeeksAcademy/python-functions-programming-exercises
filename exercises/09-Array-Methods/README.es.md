@@ -10,7 +10,7 @@ tutorial: "https://www.youtube.com/watch?v=Ne8ZRZTSaQA"
 
 ## 💡 Pistas:
 
-- Cada lista viene con funciones predeterminadas que permiten ordenarla, ¡úsalas dentro de tu función!
++ Cada lista viene con funciones predeterminadas que permiten ordenarla, ¡úsalas dentro de tu función!
 
 + ¿Atascado? Lee esta página sobre cómo ordenar listas:
 

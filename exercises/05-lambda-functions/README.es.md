@@ -17,7 +17,7 @@ def multiply(p1, p2):
 multiply = lambda p1,p2: p1 * p2
 ```
 
-### 👉 Caracteristicas:
+### 👉 Características:
 
 + Las **funciones lambda** tienen que ser siempre muy pequeñas.
 
@@ -32,7 +32,7 @@ multiply = lambda p1,p2: p1 * p2
 
 1. Crea una variable llamada `is_odd`.
 
-2. Asígnale una función **lambda** que devuelva `True` o `False` dependiendo de si un número dado es impar o no.
+2. Asígnale una función **lambda** que devuelva `True` si un número dado es impar, o `False` si no lo es.
 
 ## 💡 Pista:
 

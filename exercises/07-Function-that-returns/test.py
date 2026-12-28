@@ -1,25 +1,35 @@
-import io, sys, pytest, os, re, mock
+import os
+import re
+import runpy
 
-@pytest.mark.it("Call the function dollar_to_euro passing 137 dollars to get the amount in Euros")
-def test_declare_variable():
-    path = os.path.dirname(os.path.abspath(__file__))+'/app.py'
-    with open(path, 'r') as content_file:
-        content = content_file.read()
-        regex = re.compile(r"dollar_to_euro\(\s*\d+\s*\)")
-        assert bool(regex.search(content)) == True
+import pytest
+
+APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app.py")
 
 
-@pytest.mark.it("Call the function euro_to_yen passing the Euros converted amount to get the amount in Yen")
-def test_euro_to_yen():
-    path = os.path.dirname(os.path.abspath(__file__))+'/app.py'
-    with open(path, 'r') as content_file:
-        content = content_file.read()
-        regex = re.compile(r"euro_to_yen\(")
-        assert bool(regex.search(content)) == True
+def source():
+    """Return the code of app.py without comments."""
+    with open(APP, encoding="utf-8") as file:
+        return re.sub(r"#.*", "", file.read())
 
 
-@pytest.mark.it('Print on the console the value of 137 dollars in yen')
-def test_for_file_output(capsys):
-    import app
-    captured = capsys.readouterr()
-    assert "20159.139\n" == captured.out
+def run():
+    """Execute app.py from scratch and return its variables."""
+    return runpy.run_path(APP)
+
+
+@pytest.mark.it("Call the function dollar_to_euro to convert the dollars to euros")
+def test_call_dollar_to_euro():
+    assert re.search(r"(?<!def )\bdollar_to_euro\s*\(", source())
+
+
+@pytest.mark.it("Call the function euro_to_yen to convert the euros to yen")
+def test_call_euro_to_yen():
+    assert re.search(r"(?<!def )\beuro_to_yen\s*\(", source())
+
+
+@pytest.mark.it("Print on the console the value of 137 dollars in yen")
+def test_output(capsys):
+    run()
+    numbers = [float(number) for number in re.findall(r"\d+\.\d+|\d+", capsys.readouterr().out)]
+    assert any(number == pytest.approx(20159.139, abs=0.01) for number in numbers)

@@ -21,4 +21,4 @@ print(multiply(2,2))
 
 ## 💡 Hint:
 
-+ Google "how to remove last letter from string python" (you can use the square brackets).
++ You can take a part of a string with square brackets: `"python"[0:3]` is `"pyt"`. Negative positions count from the end.

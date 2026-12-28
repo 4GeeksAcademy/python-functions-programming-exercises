@@ -21,4 +21,4 @@ print(multiply(2,2))
 
 ## 💡 Pista:
 
-+ Busca en Google "como eliminar el último caracter de un string python" (puedes usar los corchetes).
++ Puedes tomar una parte de un string con corchetes: `"python"[0:3]` es `"pyt"`. Las posiciones negativas cuentan desde el final.

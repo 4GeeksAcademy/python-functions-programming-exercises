@@ -8,14 +8,14 @@ A function could receive zero parameters, and it always returns something, even 
 
 👉 [Click here to read more about functions](https://4geeks.com/lesson/working-with-functions-python).
 
-For example: a function that calculates the area of a square will be something like this:
+For example: a function that calculates the area of a square or a rectangle will be something like this:
 
 ```python
 def calculate_area(length, width):
     return length * width
 ```
 
-If you want to use that function to calculate the area of a square with:
+If you want to use that function to calculate the area of a rectangle with:
 
 ```python
 length = 3
@@ -42,7 +42,7 @@ square_area1 = calculate_area(4,4)
 
 ## 💡 Hints:
 
-+ Call the `calculate_area` function three times, one per each square, passing the length and edge of each square.
++ Call the `calculate_area` function three times, one per each square, passing the length and width of each square.
 
 + 📹 [9 min video about functions in Python](https://www.youtube.com/watch?v=NE97ylAnrz4).
 
