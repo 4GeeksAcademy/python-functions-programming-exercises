@@ -5,7 +5,7 @@ tutorial: "https://www.youtube.com/watch?v=F7_I8PD38ZQ"
 
 Una función podría recibir 0 parámetros y devolverá algo siempre, incluso si no añades explícitamente el `return`.
 
-👉 [Clic aquí para saber más sobre funciones](https://4geeks.com/es/lesson/working-with-functions-python-es).
+👉 [Clic aquí para saber más sobre funciones](https://4geeks.com/es/lesson/trabajando-con-funciones-en-python).
 
 Por ejemplo, una función que calcula el área de un cuadrado o un rectángulo sería algo como esto:
 
